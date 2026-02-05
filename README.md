@@ -22,16 +22,24 @@ Frontend (Next.js)
 
 ### Backend
 cd backend
+
 python -m venv venv
+
 source venv/bin/activate
+
 pip install -r requirements.txt
+
 python sweep.py
+
 uvicorn api:app --reload
 
 ### Frontend
 cd frontend
+
 npm install
+
 npm run dev
+
 
 Visit http://localhost:3000.
 
